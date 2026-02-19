@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Hide Pay",
+  "version": "1.0",
+  "description": "Hides the .flash-warn section on GitHub pages.",
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "css": ["hide.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
